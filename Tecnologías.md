@@ -1,6 +1,6 @@
 Las tecnologías definidas para poder cumplir los requerimientos del proyecto fueron discutidas, analizadas y aceptadas por parte del equipo y sus coordinadores, como sus profesores y socio formador. Estas tecnologías son:
 
-**Front-end:**
+* **Front-end:**
 * ReactJS
 * SCSS
 * Carbon Design System
