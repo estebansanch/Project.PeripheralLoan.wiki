@@ -5,11 +5,11 @@
 ## La mayoria de las auxiliares son dependencias dentro de los frameworks utilizados asi que cuentan con varias herramientas que nos permiten facilitar el trabajo dentro del proyecto. Una biblioteca utilizada es Chart.js para la elaboracion de gráficas. 
 
 ## Como mencionado anteriormente, las tecnologías son librerías y frameworks las que son: 
-## * Frontend:
-## * * ReactJS
-## * * SCSS
-## * * Carbon Design System
-## * Backend:
-## * * NodeJS
-## * * DB2
-## * * Express.js
+ * Frontend:
+ * * ReactJS
+ * * SCSS
+ * * Carbon Design System
+ * Backend:
+ * * NodeJS
+ * * DB2
+ * * Express.js
