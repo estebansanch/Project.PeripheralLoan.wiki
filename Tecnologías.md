@@ -4,7 +4,7 @@ Las tecnologías definidas para poder cumplir los requerimientos del proyecto fu
 * ReactJS
 * SCSS
 * Carbon Design System
-** Back-end:**
+**Back-end:**
 * NodeJS
 * DB2
 * Express.js
